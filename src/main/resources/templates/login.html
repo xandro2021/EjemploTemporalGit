@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login 2</title>
+</head>
+
+<body>
+    <h2>Iniciar sesión en Auth0</h2>
+
+    <form method="post" action="/login">
+        <div>
+            <label>Usuario:</label>
+            <input type="text" name="username">
+        </div>
+        <div>
+            <label>Contraseña:</label>
+            <input type="password" name="password">
+        </div>
+        <button type="submit">Ingresar</button>
+    </form>
+
+    <a href="/oauth2/authorization/google">
+        <button>Login con Google</button>
+    </a>
+
+    <div>
+        <p>Usuarios de prueba:</p>
+        <p>admin / admin</p>
+        <p>user / user</p>
+    </div>
+</body>
+
+</html>

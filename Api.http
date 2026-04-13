@@ -1,0 +1,72 @@
+### Login: obtener JWT
+POST http://localhost:8080/auth/login
+Content-Type: application/json
+
+{
+"username": "admin",
+"password": "admin"
+}
+
+###
+GET http://localhost:8080/categories
+Cookie: JSESSIONID=924DB7778882E1DD52F40CC252D7DE34
+###
+GET http://localhost:8080/categories/2
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NTQ5NDA1MywiZXhwIjoxNzc1NDk3NjUzfQ.5vq3jechxDhN9Ge29YhTFZ_77ELUVW9WfUlhr4SbV7Y
+###
+POST http://localhost:8080/categories
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NTQ5NDA1MywiZXhwIjoxNzc1NDk3NjUzfQ.5vq3jechxDhN9Ge29YhTFZ_77ELUVW9WfUlhr4SbV7Y
+Content-Type: application/json
+
+{
+"description": "Postres"
+}
+
+###
+PUT http://localhost:8080/categories/2
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NTQ5NDA1MywiZXhwIjoxNzc1NDk3NjUzfQ.5vq3jechxDhN9Ge29YhTFZ_77ELUVW9WfUlhr4SbV7Y
+Content-Type: application/json
+
+{
+"description": "Cocktails"
+}
+
+###
+DELETE http://localhost:8080/categories/4
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NTQ5NDA1MywiZXhwIjoxNzc1NDk3NjUzfQ.5vq3jechxDhN9Ge29YhTFZ_77ELUVW9WfUlhr4SbV7Y
+
+###
+GET http://localhost:8080/products
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NTUwNDUwMywiZXhwIjoxNzc1NTA4MTAzfQ.XBEpZ2plXoQysEvwqgjB979ovMsn8y25pTx_4c7GqdA
+###
+GET http://localhost:8080/products/3
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NTUwNDUwMywiZXhwIjoxNzc1NTA4MTAzfQ.XBEpZ2plXoQysEvwqgjB979ovMsn8y25pTx_4c7GqdA
+###
+POST http://localhost:8080/products
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NTUwNDUwMywiZXhwIjoxNzc1NTA4MTAzfQ.XBEpZ2plXoQysEvwqgjB979ovMsn8y25pTx_4c7GqdA
+Content-Type: application/json
+
+{
+    "description": "Dummy",
+    "price": 1000,
+    "category": {
+        "id": 6
+    }
+}
+
+###
+PUT http://localhost:8080/products/3
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NTUwMjY1MSwiZXhwIjoxNzc1NTA2MjUxfQ.rZk4mMRc8zojeY4idIqNQMG-e2cHHBuq3eYTkf9eC2o
+Content-Type: application/json
+
+{
+    "description": "La Supremasn",
+    "price": 10020,
+    "category": {
+        "id": 11
+    }
+}
+
+###
+DELETE http://localhost:8080/products/1
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc3NTQ5NDA1MywiZXhwIjoxNzc1NDk3NjUzfQ.5vq3jechxDhN9Ge29YhTFZ_77ELUVW9WfUlhr4SbV7Y
