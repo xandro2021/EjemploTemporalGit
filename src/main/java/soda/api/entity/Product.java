@@ -1,7 +1,7 @@
 package soda.api.entity;
 
 import jakarta.persistence.*;
-// Clase de Productos
+
 @Entity
 @Table(name = "products")
 public class Product {
