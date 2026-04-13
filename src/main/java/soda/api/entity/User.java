@@ -3,6 +3,7 @@ package soda.api.entity;
 import jakarta.persistence.*;
 
 // Comentario usuario para git
+// Comentario nuevo de DIFF
 @Entity
 @Table(name = "users")
 public class User {

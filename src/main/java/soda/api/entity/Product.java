@@ -2,6 +2,7 @@ package soda.api.entity;
 
 import jakarta.persistence.*;
 
+// OTRO COMENTARIO TRUCHO
 @Entity
 @Table(name = "products")
 public class Product {
